@@ -21,7 +21,7 @@ public class Day{{DAY_NUM}} {
         try (Scanner fsc = new Scanner(file)) {
             while (fsc.hasNextLine()) {
                 String line = fsc.nextLine();                
-                if(line.strip().length() == 0) continue;
+                if(line.isBlank()) continue;
 
                 
             }
